@@ -1,0 +1,8 @@
+.playwright-google-profile/
+.chrome-profile-clone/
+__pycache__/
+credenciales.txt
+output/
+build/
+dist/
+*.spec
