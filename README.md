@@ -1,6 +1,6 @@
 # Google Photos -> Trash
 
-[Descargar ejecutable (Windows .exe)](../../releases/latest/download/google-photos-to-trash.exe)
+[Descargar ejecutable (Windows .exe)](https://github.com/AxierSangroniz/google-photos-to-trash/blob/main/downloads/google-photos-to-trash.exe?raw=1)
 
 ![Google Photos to Trash](assets/google-photos-trash-hero.svg)
 
